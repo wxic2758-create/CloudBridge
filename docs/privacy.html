@@ -44,9 +44,9 @@
 <body>
   <main>
     <h1>CloudBridge Privacy Policy</h1>
-    <p class="muted">Last updated: September 7, 2026</p>
+    <p class="muted">Last updated: December 3, 2026</p>
 
-    <p>CloudBridge is a macOS SFTP client that lets users connect to servers they provide and control.</p>
+    <p>CloudBridge is a macOS SFTP client and Linux remote desktop viewer for servers you provide and control.</p>
 
     <h2>Data Collection</h2>
     <p>CloudBridge does not collect personal data for the developer. Connections to user-selected servers are described below.</p>
@@ -70,8 +70,12 @@
     <p>CloudBridge can browse, preview, and download files from servers selected by the user. File content is transferred directly between the user's Mac and the user-specified server. The developer does not receive, store, or process file contents.</p>
     <p>CloudBridge stores completed download metadata locally on the user's Mac, including the server identifier, remote path, and local destination. This history is used to show completed transfers and local-copy status. Repeated downloads are saved with a unique local filename so an existing file is not overwritten. The history can be removed with Clear Download History and is never sent to the developer.</p>
 
+    <h2>Remote Desktop and Clipboard</h2>
+    <p>Desktop windows and input travel between your Mac and the server you select over SSH. When you paste text into a remote desktop, CloudBridge sends it to that server. When you copy text from the remote desktop, CloudBridge can place it on your Mac clipboard. Clipboard contents are not sent to the developer or stored in a CloudBridge history.</p>
+    <p>CloudBridge checks the remote Firefox profile for completed downloads in the server user’s Downloads folder so it can show the file name and size and ask where to keep the file. Keep on Server leaves the file in place. Move to Mac asks you to choose a folder on your Mac, transfers and verifies the local copy, then attempts to remove the server copy. If the app cannot confirm removal, it lets you know that the server copy may remain.</p>
+
     <h2>Network Access</h2>
-    <p>CloudBridge uses network access only to connect to user-provided SSH/SFTP servers.</p>
+    <p>CloudBridge connects to the servers you choose using SSH. With your confirmation, a server can download desktop components and Firefox from their software providers during setup. Websites opened in remote Firefox are reached from the server and are subject to the websites’ own privacy policies.</p>
 
     <h2>Changes</h2>
     <p>This privacy policy may be updated when CloudBridge changes its data practices. If future versions add analytics, crash reporting, syncing, accounts, or other data collection, this policy and App Store privacy information will be updated before release.</p>
